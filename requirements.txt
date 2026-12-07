@@ -1,0 +1,2 @@
+# Image processing helper used for local asset grading (optional for serving the static site)
+Pillow>=10.0.0
