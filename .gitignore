@@ -17,3 +17,7 @@ Thumbs.db
 # Local verification / temporary outputs
 lab/
 assets/_raw/
+dist/
+
+# Vercel local metadata
+.vercel/

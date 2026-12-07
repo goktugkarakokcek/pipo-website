@@ -22,3 +22,11 @@ python -m http.server 4500
 ```
 
 Ardından tarayıcıda `http://localhost:4500/` adresini açın.
+
+## Vercel ile Yayınlama
+
+Proje `vercel.json` ve `.vercelignore` yapılandırmaları ile doğrudan Vercel'de yayınlanmaya hazırdır:
+
+1. [Vercel](https://vercel.com/new) üzerinden bu GitHub deposunu içe aktarın.
+2. Tüm build/output ayarları `vercel.json` üzerinden otomatik algılanır (yalnızca statik site dosyaları `dist/` çıktısı olarak yayınlanır; `.agents/`, `README.md`, `requirements.txt` gibi depo içi dosyalar dışarı açılmaz).
+3. **Deploy** butonuna tıklayın.

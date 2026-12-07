@@ -1,0 +1,23 @@
+# Internal project docs & tooling (not part of the deployed site)
+.agents/
+.git/
+.gitignore
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+BRIEF.md
+FINGERPRINTS.md
+README.md
+requirements.txt
+
+# Local artifacts & editor files
+dist/
+lab/
+assets/_raw/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
